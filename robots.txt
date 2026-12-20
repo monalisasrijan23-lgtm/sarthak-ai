@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://monalisasrijan23-lgtm.github.io/sarthak-ai/sitemap.xml
